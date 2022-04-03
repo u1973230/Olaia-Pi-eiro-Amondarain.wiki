@@ -1,0 +1,1 @@
+No he pogut trobar la manera de poder fer el punt 5 és el problema que m'he trobat.
